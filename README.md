@@ -2,7 +2,7 @@
 
 Alternative approach to project management with peer reviews, structured discussions, and AI-powered insights.
 
-**[Live Demo](https://hotpot-tracker.app/)** · **[Blog Post (R&D)](https://www.ivklgn.blog/posts/hotpot-tracker/)**
+**[Live Demo](https://hotpot-tracker.app/)** · **[Blog Post (R&D)](https://www.ivklgn.me/posts/hotpot-tracker/)**
 
 > Built exclusively with [InstantDB](https://www.instantdb.com/) — a real-time database for modern apps.
 

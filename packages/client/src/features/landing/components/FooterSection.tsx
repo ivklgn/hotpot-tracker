@@ -24,7 +24,7 @@ export function FooterSection({ locale }: FooterSectionProps) {
               {locale.footer.reportProblem}
             </ChakraLink>
             <ChakraLink
-              href="https://www.ivklgn.blog/posts/hotpot-tracker/"
+              href="https://www.ivklgn.me/posts/hotpot-tracker/"
               target="_blank"
               fontSize="sm"
               color="fg.muted"
